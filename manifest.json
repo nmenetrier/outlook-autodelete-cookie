@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Outlook Cookie Autodelete",
+  "version": "1.0",
+  "description": "Deletes outlook.cloud.microsoft cookies at browser startup.",
+  "permissions": ["cookies"],
+  "host_permissions": ["*://*.outlook.cloud.microsoft/*"],
+  "background": { "scripts": ["background.js"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "outlook-cookie-autodelete@local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
