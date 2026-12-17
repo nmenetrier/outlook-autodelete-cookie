@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Outlook Cookie Autodelete",
-  "version": "1.1",
-  "description": "Deletes outlook.cloud.microsoft cookies at browser startup.",
+  "version": "1.2",
+  "description": "Closes outlook.cloud.microsoft tabs and deletes its cookies at browser startup.",
   "permissions": ["cookies"],
   "host_permissions": ["*://*.outlook.cloud.microsoft/*"],
   "background": { "scripts": ["background.js"] },

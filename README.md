@@ -1,6 +1,6 @@
 # Outlook Cookie Autodelete
 
-Firefox extension that deletes all `outlook.cloud.microsoft` cookies (including subdomains) every time Firefox starts.
+Firefox extension that, every time Firefox starts, closes all `outlook.cloud.microsoft` tabs (e.g. restored from the previous session) and deletes all its cookies (including subdomains).
 
 ## Install
 
@@ -22,5 +22,5 @@ The signed `.xpi` lands in `web-ext-artifacts/`. Bump `version` in `manifest.jso
 
 ## Limitations
 
-- Cookies are only cleared at startup, not while Firefox is running.
+- Tabs and cookies are only cleared at startup, not while Firefox is running.
 - Only cookies are deleted, not other site data (localStorage, IndexedDB).
